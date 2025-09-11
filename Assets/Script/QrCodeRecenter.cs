@@ -37,7 +37,7 @@ public class QRCodeRecenter : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Space))
         {
-            SetQrCodeRecenterTarget("StartPoint");
+            SetQrCodeRecenterTarget("Gate");
         }
     }
 
