@@ -7,10 +7,10 @@ public class QRScanManager : MonoBehaviour
     void Update()
     {
         // Wait for QRCodeRecenter to exist
-        if (QRCodeRecenter.Instance == null) return;
+        if (QrCodeRecenter.Instance == null) return;
 
         // Show warning if not scanned yet
-        bool scanned = QRCodeRecenter.Instance.hasScannedSuccessfully;
+        bool scanned = QrCodeRecenter.Instance.hasScannedSuccessfully;
         warningPanel.SetActive(!scanned);
     }
 }
